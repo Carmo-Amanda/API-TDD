@@ -43,8 +43,8 @@ Além disso, o projeto traz boas práticas de como **documentar** e **estruturar
 
 1. **Clone o repositório**
    ```bash
-   git clone https://github.com/seu-usuario/nome-do-repositorio.git
-   cd nome-do-repositorio
+   git clone https://github.com/seu-usuario/API-TDD.git
+   cd API-TDD
    ```
 
 2. **Crie e ative um ambiente virtual**
@@ -81,7 +81,7 @@ pytest
 
 ---
 
-## 📂 Estrutura de Pastas (exemplo)
+## 📂 Estrutura de Pastas
 
 ```
 📦 nome-do-repositorio
